@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRASI DEPO'EL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-wrap">
+        <header class="masthead">
+            <div class="masthead-top">
+                <img src="img/depul.jpg" alt="Logo SMAN 80" class="logo-box">
+                <div class="title-block">
+                    <span class="kicker">KHUSUS JALUR PRESTASI</span>
+                    <h1>REGISTRASI DEPO'EL</h1>
+                </div>
+            </div>
+            <nav class="tab-bar">
+                <a href="index.html" class="tab"><abbr title="Sejarahnya Depoel">SEJARAH</abbr></a>
+                <a href="index2.html" class="tab active">REGISTRASI</a>
+                <a href="mailto:muhammadathallahsabihat08@gmail.com" class="tab">DEPOELMAIL</a>
+            </nav>
+        </header>
+
+        <section class="panel">
+            <h2 class="panel-title">FORMULIR PENDAFTARAN</h2>
+
+            <form action="#" method="post" class="zine-form">
+                <div class="row-pair">
+                    <div class="input-slot">
+                        <label for="nama">NAMA:</label>
+                        <input type="text" id="nama" name="nama" placeholder="Nama lu...">
+                    </div>
+                    <div class="input-slot">
+                        <label for="password">PASSWORD:</label>
+                        <input type="password" id="password" name="password" placeholder="Password...">
+                    </div>
+                </div>
+
+                <div class="input-slot">
+                    <span class="slot-label">KOMITMEN:</span>
+                    <div class="stack-checks">
+                        <label class="pick"><input type="checkbox" name="setuju" value="ya"> Saya setuju mau masuk depoel</label>
+                        <label class="pick"><input type="checkbox" name="cinta" value="ya"> Saya cinta depoel</label>
+                        <label class="pick"><input type="checkbox" name="berubah" value="ya"> Saya berubah pikiran</label>
+                    </div>
+                </div>
+
+                <div class="row-pair">
+                    <div class="input-slot">
+                        <label for="alasan">MENGAPA MEMILIH DEPO'EL?</label>
+                        <select id="alasan" name="alasan">
+                            <option value="bagus">KARENA BAGUS</option>
+                            <option value="adiwiyata">SEKOLAH ADIWIYATA</option>
+                            <option value="pintar">BANYAK ANAK PINTAR</option>
+                            <option value="raihan">ADA M RAIHAN</option>
+                        </select>
+                    </div>
+
+                    <div class="input-slot">
+                        <span class="slot-label">APAKAH ANDA YAKIN MEMILIH DEPOEL?</span>
+                        <div class="inline-picks">
+                            <label class="pick"><input type="radio" name="yakin" value="ya"> IYA</label>
+                            <label class="pick"><input type="radio" name="yakin" value="tidak"> TIDAK</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-slot">
+                    <label for="nanya">COMMENT:</label>
+                    <textarea id="nanya" name="nanya" rows="4" placeholder="Tulis komentar..."></textarea>
+                </div>
+
+                <div class="btn-row">
+                    <button type="submit" class="btn-hit">SUBMIT</button>
+                    <button type="reset" class="btn-clear">RESET</button>
+                </div>
+            </form>
+        </section>
+
+        <footer class="foot-note">
+            <span>DEPO'EL // SMAN 80 JAKARTA</span>
+            <span>JALUR PRESTASI</span>
+        </footer>
+    </div>
+
+</body>
+</html>
